@@ -1,0 +1,7 @@
+customer_id,tenure,Contract,MonthlyCharges,InternetService,TechSupport,OnlineSecurity,PaymentMethod,PaperlessBilling
+CUST-1001,2,Month-to-month,94.5,Fiber optic,No,No,Electronic check,Yes
+CUST-1002,54,Two year,52.0,DSL,Yes,Yes,Bank transfer (automatic),No
+CUST-1003,11,Month-to-month,82.0,Fiber optic,No,Yes,Electronic check,Yes
+CUST-1004,28,One year,64.5,DSL,Yes,No,Credit card (automatic),Yes
+CUST-1005,5,Month-to-month,79.0,Fiber optic,No,No,Mailed check,Yes
+CUST-1006,60,Two year,45.0,No,No,No,Bank transfer (automatic),No
